@@ -1,0 +1,14 @@
+h1{
+    border-bottom: 2px solid rgb(185, 37, 86);
+}
+h2{
+    border: 2px SOLID #AAA;
+}
+#datos{
+    BORDER-TOP:4PX DOTTED rgb(48, 0, 0);
+    border-bottom: 4PX dotted rgb(48, 0, 0);
+    background-color: rgb(255, 196, 0);
+}
+#contenido{
+    border: 2PX dashed rgb(19, 221, 127);
+}
